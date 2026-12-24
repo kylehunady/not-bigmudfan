@@ -1,6 +1,6 @@
 // Shared content. Category 1 = vessels, 2 = coasters, 3 = process. Set visible to false to remove a gallery entry. Set example to true to feature a commission reference.
 window.studio={
-  "bio": "I’m Sascha, a mechanical engineer and ceramic artist in Boston. In my studio, a hand can be a handle, a pedestal, or the only thing holding two vessels together.",
+  "bio": "Hey! I’m Sascha, a mechanical engineer and ceramic artist based in Boston. I make freaky pots and other stuff.",
   "items": [
     {
       "photo": "pair",

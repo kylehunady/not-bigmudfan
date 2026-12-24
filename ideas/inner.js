@@ -32,7 +32,7 @@ let i=0;function openPiece(j){i=(j+works.length)%works.length;const [k,title,des
 if(!items.length) $('.walls').textContent='For current studio work, send me a message.';document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>openPiece(+b.dataset.i));$('#close').onclick=()=>$('dialog').close();function movePiece(delta){const ids=[...document.querySelectorAll('.walls button:not([hidden])')].map(b=>+b.dataset.i);openPiece(ids[(ids.indexOf(i)+delta+ids.length)%ids.length])}$('#prev').onclick=()=>movePiece(-1);$('#next').onclick=()=>movePiece(1);document.addEventListener('keydown',e=>{if($('dialog').open){if(e.key==='ArrowRight')movePiece(1);if(e.key==='ArrowLeft')movePiece(-1)}})
 }else if(mode>=4){
 const portrait='<img class="portrait" src="../study/profile-'+mode+'.jpg" alt="Sascha Goldsmith">';
-const bio='<p>I’m Sascha, a mechanical engineer and ceramic artist in Boston. I make vessels held up, pulled together and sometimes almost pulled apart by sculpted hands.</p>';
+const bio='<p>Hey! I’m Sascha, a mechanical engineer and ceramic artist based in Boston. I make freaky pots and other stuff.</p>';
 const connect='<nav>'+ask+ig+'</nav>';
 if(mode===7) main.innerHTML+='<section class="red"><div class="duo"><img src="../study/profile-7.jpg" alt="Me in red light">'+photo('grip')+'</div><div class="layout"><h1>Sascha<br><i>Goldsmith</i></h1><div>'+bio+connect+'</div></div></section>';
 if(mode===8) main.innerHTML+='<section class="air"><figure><img src="../study/profile-8.jpg" alt="Me with my arms outstretched against the sky"><h1>Sascha<br>Goldsmith</h1></figure><div class="layout">'+bio+connect+'</div></section>';
@@ -41,7 +41,7 @@ if(mode===4) main.innerHTML+='<article class="profile">'+photo('wheel')+'<div>'+
 if(mode===5) main.innerHTML+='<section class="sand"><div><small>About me</small><h1>Sascha '+portrait+'<br>Goldsmith</h1><blockquote>“makin weird things out of mud”</blockquote>'+bio+connect+'</div>'+form('bud')+'</section>';
 if(mode===6) main.innerHTML+='<section class="signed"><figure>'+photo('pair')+photo('grip')+photo('palms')+'</figure><div class="signature">'+portrait+'<h1>Sascha Goldsmith</h1></div><div class="words">'+bio+connect+'</div></section>';
 }else{
-main.innerHTML+=`<article>${photo(['wheel','clay','grip'][mode-1])}<div><small>Big Mud Fan &nbsp; / &nbsp; Boston, MA</small><h1>Sascha<br>Goldsmith</h1><p>I’m Sascha, a mechanical engineer and ceramic artist in Boston. In my studio, a hand can be a handle, a pedestal, or the only thing holding two vessels together.</p><h2>Have a piece in mind?</h2><p>Use the commission form to share an idea, or send me a message on Instagram.</p><nav>${ask}${ig}</nav></div></article>`}
+main.innerHTML+=`<article>${photo(['wheel','clay','grip'][mode-1])}<div><small>Big Mud Fan &nbsp; / &nbsp; Boston, MA</small><h1>Sascha<br>Goldsmith</h1><p>Hey! I’m Sascha, a mechanical engineer and ceramic artist based in Boston. I make freaky pots and other stuff.</p><h2>Have a piece in mind?</h2><p>Use the commission form to share an idea, or send me a message on Instagram.</p><nav>${ask}${ig}</nav></div></article>`}
 main.insertAdjacentHTML('beforeend','<footer>'+homeLink+(gallery?ig:work)+'</footer>');
 
 if(!gallery) document.querySelector('main p').textContent=data.bio;
