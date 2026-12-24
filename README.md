@@ -15,6 +15,8 @@ press **Commit changes**. The live site catches up in a minute or two.
 | Change the order | Move its block up or down |
 | Pause commissions | Set `commissionsOpen` to `false` |
 | Add an Etsy shop | Paste the address into `shop` |
+| Add an email sign-up | Paste its link into `emailList` |
+| Change or remove the portrait | Edit `portrait` (empty means none) |
 | Link one piece to its Etsy page | Paste the address into that piece's `shopLink` |
 | Change the colors | Edit the four colors at the top of `style.css` |
 

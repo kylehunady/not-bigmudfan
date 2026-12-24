@@ -54,7 +54,7 @@ const open = i => {
   $('#v-title').textContent = p.title;
   $('#v-note').textContent = p.note || '';
   $('#v-size').textContent = p.size || '';
-  $('#v-links').replaceChildren(...(p.shopLink ? [out('Buy on Etsy', p.shopLink)] : []), ...ask('Ask about a piece like this'));
+  $('#v-links').replaceChildren(...(p.shopLink ? [out('Buy on Etsy', p.shopLink)] : []), ...ask('Ask me about one like this'));
   $('.step').hidden = work.length < 2;
   if (!$('#viewer').open) $('#viewer').showModal();
 };
@@ -75,12 +75,17 @@ document.addEventListener('keydown', e => {
 });
 
 // Commissions
+$('#ask-title').textContent = s.askTitle;
+const news = s.emailList ? [out('Email me when there’s new work', s.emailList)] : [];
 $('#ask-body').append(...(s.commissionsOpen
-  ? [el('p', { textContent: 'Tell me which shape caught your eye, roughly what size you want, and what the hands should be doing.' }),
-     el('p', { className: 'links' }, out('Open the commission form', s.commissionForm))]
-  : [el('p', { textContent: s.pausedNote }), el('p', { className: 'links' }, out('Instagram', s.instagram))]));
+  ? [el('p', { textContent: s.ask }),
+     el('p', { className: 'links' }, out('Commissions and inquiries', s.commissionForm), out('DM me', s.instagram), ...news),
+     el('p', { className: 'ps', textContent: s.askPS })]
+  : [el('p', { textContent: s.pausedNote }), el('p', { className: 'links' }, out('DM me', s.instagram), ...news)]));
 
 // About
 $('#tagline').textContent = s.tagline;
 $('#about-text').textContent = s.about;
 load($('#about-photo'), s.aboutPhoto);
+
+if (s.portrait) $('.hello').prepend(Object.assign(photo(s.portrait, 'Me, kicking up sand'), { className: 'portrait' }));

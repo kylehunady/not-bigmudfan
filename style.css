@@ -43,9 +43,13 @@ section[id]{margin:0 var(--side);padding:clamp(40px,6vw,96px) 0;border-top:1px s
 #ask{display:grid;grid-template-columns:1fr 1fr;gap:4vw}
 #ask p:first-child{max-width:40ch;margin-bottom:14px;font-size:20px}
 #about{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}
-#about img{width:100%;height:min(70svh,60vw);object-fit:cover;object-position:50% 60%}
+#about>img{width:100%;height:min(70svh,60vw);object-fit:cover;object-position:50% 60%}
 #about div>p{max-width:42ch;margin-bottom:16px;font-size:20px}
-#about .tagline{font:italic clamp(34px,4.4vw,68px)/1.02 book,Georgia,serif;margin-bottom:24px;text-wrap:balance}
+.ps{font-size:15px;margin-top:10px}
+.hello{display:flex;align-items:center;gap:clamp(18px,2.4vw,36px);margin-bottom:24px}
+.hello .portrait{width:clamp(130px,15vw,230px);height:auto;aspect-ratio:1;flex:none;border:6px solid #f4f3ea;transform:rotate(-4deg);object-position:50% 50%}
+#about .hello p{margin:0}
+#about .tagline{font:italic clamp(32px,3.7vw,60px)/1.02 book,Georgia,serif;margin-bottom:24px;text-wrap:balance}
 footer{display:flex;justify-content:space-between;margin:0 var(--side);padding:22px 0 34px;border-top:1px solid;font-size:15px}
 
 dialog{border:0;padding:0;margin:auto;width:min(1080px,94vw);max-height:94svh;background:#f4f3ea;color:var(--forest)}
@@ -73,7 +77,7 @@ dialog::backdrop{background:#1a2419d9}
   .grid button:first-child img{height:92vw}
   .grid span{font-size:16px}
   #ask,#about{grid-template-columns:1fr;gap:20px}
-  #about img{height:62svh}
+  #about>img{height:62svh}
   dialog[open]{display:block;overflow:auto}
   #v-photo{height:52svh}
   #close{right:16px;top:4px;background:#f4f3ea;padding:10px 12px}

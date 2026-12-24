@@ -6,17 +6,22 @@ window.site = {
   // ---- Links -------------------------------------------------------------
   instagram: "https://www.instagram.com/bigmudfan/",
   commissionForm: "https://forms.gle/RcmBThPvnmqTceUt9",
+  emailList: "",     // paste a sign-up link here and an "Email me when there's new work" link appears.
   shop: "",          // paste an Etsy shop address here and a Shop link appears. Empty = no link.
 
   // ---- Commissions -------------------------------------------------------
   // Busy month? Change true to false. The form links go away and pausedNote shows instead.
   commissionsOpen: true,
-  pausedNote: "Commissions are paused for now. I post new work on Instagram first.",
+  pausedNote: "Not taking commissions right now. DM me and I’ll let you know when I am.",
 
   // ---- Words -------------------------------------------------------------
   tagline: "makin weird things out of mud",
-  about: "I’m Sascha, a mechanical engineer and ceramic artist in Boston. In my studio, a hand can be a handle, a pedestal, or the only thing holding two vessels together.",
+  about: "Hey! I’m Sascha, a mechanical engineer and ceramic artist based in Boston. I make pots with hands on them. Sometimes the hands are the only thing holding the pot together.",
   aboutPhoto: "wheel.jpg",
+  portrait: "portrait.jpg",     // a small photo of you. Empty = no portrait.
+  askTitle: "Want something weird?",
+  ask: "DM me or fill out the form. Tell me the size, the style, and what you want the hands to be doing. One piece or a matching set, either works.",
+  askPS: "PS, everything you put in the form stays private.",
 
   // ---- The shelf at the top (cut-out photos, up to three) ------------------
   // "describe" is read aloud by screen readers. It does not show on the page.
@@ -35,7 +40,7 @@ window.site = {
     {
       photo: "pair.jpg",
       title: "Hand-held vessels",
-      note: "One pot rests on fingertips. Two hands hold the other together.",
+      note: "One pot sits on its fingertips. The other one is being held together.",
       size: "",
       shopLink: "",
       show: true
@@ -51,7 +56,7 @@ window.site = {
     {
       photo: "cradle.jpg",
       title: "Cradle",
-      note: "A low palm supports a vessel with an uneven lip.",
+      note: "One palm, one pot, one wobbly rim.",
       size: "",
       shopLink: "",
       show: true
@@ -59,7 +64,7 @@ window.site = {
     {
       photo: "palms.jpg",
       title: "Coaster studies",
-      note: "The same hand, tried a few different ways around a disc.",
+      note: "Coasters, but a hand is holding them. Still working out the grip.",
       size: "",
       shopLink: "",
       show: true
@@ -67,7 +72,7 @@ window.site = {
     {
       photo: "grip.jpg",
       title: "Knuckle detail",
-      note: "Fine ridges and folds cross the back of the hand.",
+      note: "Knuckles, up close.",
       size: "",
       shopLink: "",
       show: true
