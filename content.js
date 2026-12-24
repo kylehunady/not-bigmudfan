@@ -11,11 +11,11 @@ window.site = {
   // ---- Commissions -------------------------------------------------------
   // Busy month? Change true to false. The form links go away and pausedNote shows instead.
   commissionsOpen: true,
-  pausedNote: "Commissions are paused for now. New work goes up on Instagram first.",
+  pausedNote: "Commissions are paused for now. I post new work on Instagram first.",
 
   // ---- Words -------------------------------------------------------------
   tagline: "makin weird things out of mud",
-  about: "Sascha is a mechanical engineer and ceramic artist in Boston. In her studio, a hand can be a handle, a pedestal, or the only thing holding two vessels together.",
+  about: "I’m Sascha, a mechanical engineer and ceramic artist in Boston. In my studio, a hand can be a handle, a pedestal, or the only thing holding two vessels together.",
   aboutPhoto: "wheel.jpg",
 
   // ---- The shelf at the top (cut-out photos, up to three) ------------------

@@ -66,7 +66,7 @@ document.addEventListener('keydown', e => {
 
 // Commissions
 $('#ask-body').append(...(s.commissionsOpen
-  ? [el('p', { textContent: 'Tell Sascha which shape caught your eye, roughly what size you want, and what the hands should be doing.' }),
+  ? [el('p', { textContent: 'Tell me which shape caught your eye, roughly what size you want, and what the hands should be doing.' }),
      el('p', { className: 'links' }, out('Open the commission form', s.commissionForm))]
   : [el('p', { textContent: s.pausedNote }), el('p', { className: 'links' }, out('Instagram', s.instagram))]));
 
