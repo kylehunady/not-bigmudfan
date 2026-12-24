@@ -23,12 +23,12 @@ Made a mistake? Every earlier version is under **History** on the file's page.
 Photos about 1600 px on the long side look sharp and load quickly. The three at the top of the page are cut-outs with
 a transparent background, saved as PNG.
 
-## Before this goes live
+## Still a draft
 
-- [ ] Sascha approves each photo and caption. The current photos are small frames from @bigmudfan, used as stand-ins.
-- [ ] Replace the stand-ins with originals.
-- [ ] Delete the `photos/*` lines in `.gitignore` so the photos upload.
-- [ ] Remove the `robots` line in `index.html`.
-- [ ] On GitHub: Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
+- [ ] Sascha checks the photos, titles and captions. The photos are small frames from her public
+      [@bigmudfan](https://www.instagram.com/bigmudfan/) posts.
+- [ ] Replace them with larger originals.
+- [ ] Remove the `robots` line in `index.html` so search engines can list the site.
 
+Photos and artwork belong to Sascha Goldsmith.
 Fonts are open licence; each licence file sits beside its font in `fonts/`.

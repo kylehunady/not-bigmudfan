@@ -1,5 +1,2 @@
-# Stand-in photos stay off GitHub until Sascha approves them. Delete the next two lines after that.
-photos/*
-!photos/README.md
 .DS_Store
 Thumbs.db

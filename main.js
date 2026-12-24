@@ -2,12 +2,17 @@
 const s = window.site, $ = q => document.querySelector(q);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 const out = (text, href) => el('a', { textContent: text + ' ↗', href, target: '_blank', rel: 'noopener' });
-const photo = (file, alt) => {
-  const img = el('img', { alt });
-  img.onerror = () => img.classList.add('missing');
+const svg = (w, h, inside) => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${inside}</svg>`);
+// Stand-ins shown when a photo has not been uploaded yet: a plain vase on the shelf, a labeled panel elsewhere.
+const vase = svg(200, 400, '<path fill="#8fa083" d="M72 6h56l-8 66c4 34 66 62 66 150 0 80-34 120-44 172H58c-10-52-44-92-44-172 0-88 62-116 66-150z"/>');
+const panel = svg(800, 800, '<path fill="#afbaa3" d="M0 0h800v800H0z"/><text x="400" y="412" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="44" fill="#253624">Photo to come</text>');
+const load = (img, file, standIn = panel) => {
+  img.classList.remove('missing');
+  img.onerror = () => { img.onerror = null; img.classList.add('missing'); img.src = standIn; };
   img.src = 'photos/' + file;
   return img;
 };
+const photo = (file, alt, standIn) => load(el('img', { alt }), file, standIn);
 
 // Links appear only when there is somewhere to go.
 const ask = text => s.commissionsOpen ? [out(text, s.commissionForm)] : [];
@@ -21,7 +26,7 @@ const setCaption = i => {
   [...$('#shelf').children].forEach((b, j) => b.setAttribute('aria-pressed', i === j));
 };
 s.shelf.forEach((p, i) => {
-  const b = el('button', { type: 'button' }, photo(p.photo, p.caption));
+  const b = el('button', { type: 'button' }, photo(p.photo, p.caption, vase));
   b.style.setProperty('--h', p.height / 100);
   b.onclick = () => setCaption(i);
   $('#shelf').append(b);
@@ -34,9 +39,7 @@ let at = 0;
 const open = i => {
   at = (i + work.length) % work.length;
   const p = work[at];
-  $('#v-photo').classList.remove('missing');
-  $('#v-photo').onerror = () => $('#v-photo').classList.add('missing');
-  $('#v-photo').src = 'photos/' + p.photo;
+  load($('#v-photo'), p.photo);
   $('#v-photo').alt = p.title;
   $('#v-title').textContent = p.title;
   $('#v-note').textContent = p.note || '';
@@ -70,5 +73,4 @@ $('#ask-body').append(...(s.commissionsOpen
 // About
 $('#tagline').textContent = s.tagline;
 $('#about-text').textContent = s.about;
-$('#about-photo').onerror = e => e.target.classList.add('missing');
-$('#about-photo').src = 'photos/' + s.aboutPhoto;
+load($('#about-photo'), s.aboutPhoto);

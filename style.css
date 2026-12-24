@@ -11,7 +11,6 @@ a:hover{color:var(--clay)}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 :focus-visible{outline:3px solid var(--clay);outline-offset:4px}
 img{display:block;max-width:100%}
-img.missing{background:var(--ledge);color:var(--forest);font-size:14px;min-height:160px;padding:12px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:2}
 h1,h2{font-family:soft,Georgia,serif;font-weight:360;letter-spacing:-.04em;line-height:1;text-wrap:balance}
 h2{font-size:clamp(34px,5vw,76px)}
@@ -28,7 +27,6 @@ h1{font-size:min(13vw,19svh);text-align:center;padding:3svh 0 2svh;white-space:n
 .shelf{flex:1;display:flex;justify-content:center;align-items:flex-end;gap:7vw;border-bottom:min(1.4vw,18px) solid var(--ledge)}
 .shelf button{--tall:min(52svh,58vw);transition:transform .25s;transform-origin:bottom}
 .shelf img{height:calc(var(--tall)*var(--h));width:auto;filter:drop-shadow(8px 6px 8px #2836254d)}
-.shelf img.missing{min-width:22vw}
 .shelf button:hover,.shelf button[aria-pressed=true]{transform:translateY(-1.6svh)}
 .caption{font:italic clamp(26px,3vw,46px)/1.1 book,Georgia,serif;text-align:center;padding:3.4svh 16px}
 
