@@ -20,7 +20,7 @@ window.site = {
 
   // ---- Words -------------------------------------------------------------
   tagline: "makin weird things out of mud",
-  about: "Hey! I’m Sascha, a mechanical engineer and ceramic artist based in Boston. I make pots with hands on them. Sometimes the hands are the only thing holding the pot together.",
+  about: "Hey! I’m Sascha, a mechanical engineer and ceramic artist based in Boston. I make freaky pots and other stuff.",
   aboutPhoto: "wheel.jpg",
   portrait: "portrait.jpg",     // a small photo of you. Empty = no portrait.
 
