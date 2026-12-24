@@ -25,10 +25,9 @@ nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
 .hero{min-height:calc(100svh - 70px);display:flex;flex-direction:column;overflow:hidden}
 h1{font-size:min(13vw,19svh);text-align:center;padding:3svh 0 2svh;white-space:nowrap}
 .shelf{flex:1;display:flex;justify-content:center;align-items:flex-end;gap:7vw;border-bottom:min(1.4vw,18px) solid var(--ledge)}
-.shelf button{--tall:min(52svh,58vw);transition:transform .35s cubic-bezier(.3,1.7,.5,1)}
-.shelf img{transform-origin:50% 100%;height:calc(var(--tall)*var(--h));width:auto;filter:drop-shadow(8px 6px 8px #1b2c5e4d)}
-@media(hover:hover){.shelf button:hover{transform:translateY(-1.2svh)}}
-.shelf button[aria-pressed=true]{transform:translateY(-4.5svh)}
+.shelf div{--tall:min(52svh,58vw)}
+.shelf img{transition:transform .4s cubic-bezier(.3,2.2,.5,1);height:calc(var(--tall)*var(--h));width:auto;filter:drop-shadow(8px 6px 8px #1b2c5e4d)}
+@media(hover:hover){.shelf div:hover img{transform:translateY(-2.5svh)}}
 
 .quick{display:flex;flex-wrap:wrap;justify-content:center;gap:6px clamp(28px,5vw,80px);padding:clamp(14px,2.6svh,28px) var(--side);font:clamp(24px,2.5vw,38px)/1.2 book,Georgia,serif}
 .quick a{padding:6px 0}
@@ -70,7 +69,7 @@ dialog::backdrop{background:#111b3ad9}
   .hero{min-height:min(calc(100svh - 70px),165vw)}
   h1{font-size:16.5vw;padding:5svh 0 3svh}
   .shelf{gap:4vw}
-  .shelf button{--tall:min(50svh,80vw)}
+  .shelf div{--tall:min(50svh,80vw)}
   .grid,.grid button,.grid button:nth-child(n){grid-column:auto}
   .grid{grid-template-columns:1fr 1fr}
   .grid button:first-child{grid-column:1/-1}
