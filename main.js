@@ -4,8 +4,8 @@ const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.crea
 const out = (text, href) => el('a', { textContent: text + ' ↗', href, target: '_blank', rel: 'noopener' });
 const svg = (w, h, inside) => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${inside}</svg>`);
 // Stand-ins shown when a photo has not been uploaded yet: a plain vase on the shelf, a labeled panel elsewhere.
-const vase = svg(200, 400, '<path fill="#8fa083" d="M72 6h56l-8 66c4 34 66 62 66 150 0 80-34 120-44 172H58c-10-52-44-92-44-172 0-88 62-116 66-150z"/>');
-const panel = svg(800, 800, '<path fill="#afbaa3" d="M0 0h800v800H0z"/><text x="400" y="412" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="44" fill="#253624">Photo to come</text>');
+const vase = svg(200, 400, '<path fill="#8fb0cc" d="M72 6h56l-8 66c4 34 66 62 66 150 0 80-34 120-44 172H58c-10-52-44-92-44-172 0-88 62-116 66-150z"/>');
+const panel = svg(800, 800, '<path fill="#a9c4da" d="M0 0h800v800H0z"/><text x="400" y="412" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="44" fill="#1b2c5e">Photo to come</text>');
 const load = (img, file, standIn = panel) => {
   img.classList.remove('missing');
   img.onerror = () => { img.onerror = null; img.classList.add('missing'); img.src = standIn; };
