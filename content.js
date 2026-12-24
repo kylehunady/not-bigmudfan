@@ -19,10 +19,11 @@ window.site = {
   aboutPhoto: "wheel.jpg",
 
   // ---- The shelf at the top (cut-out photos, up to three) ------------------
+  // "describe" is read aloud by screen readers. It does not show on the page.
   shelf: [
-    { photo: "cutout-fingertips.png",    caption: "A pot on fingertips",         height: 60 },
-    { photo: "cutout-held-together.png", caption: "Two vessels held together",   height: 100 },
-    { photo: "cutout-palm.png",          caption: "A palm around the base",      height: 74 }
+    { photo: "cutout-fingertips.png",    describe: "A pot on fingertips",         height: 60 },
+    { photo: "cutout-held-together.png", describe: "Two vessels held together",   height: 100 },
+    { photo: "cutout-palm.png",          describe: "A palm around the base",      height: 74 }
   ],
 
   // ---- The work ------------------------------------------------------------

@@ -20,18 +20,28 @@ const shop = () => s.shop ? [out('Shop on Etsy', s.shop)] : [];
 $('[data-links=nav]').append(...shop(), ...(s.commissionsOpen ? ask('Commissions') : [out('Instagram', s.instagram)]));
 $('[data-links=about]').append(out('Instagram', s.instagram), ...shop(), ...ask('Commissions'));
 
-// Shelf
-const setCaption = i => {
-  $('#caption').textContent = s.shelf[i].caption;
-  [...$('#shelf').children].forEach((b, j) => b.setAttribute('aria-pressed', i === j));
-};
+// Shelf: click a pot and it pops up or settles back down, each with its own move.
+const moves = [
+  // hop, landing with a squash like soft clay
+  [{ transform: 'none' }, { transform: 'scale(1.1,.86)', offset: .15 }, { transform: 'translateY(-16%) scale(.94,1.08)', offset: .45 }, { transform: 'scale(1.09,.9)', offset: .75 }, { transform: 'scale(.98,1.03)', offset: .88 }, { transform: 'none' }],
+  // teeter from side to side, as if it might tip over
+  [{ transform: 'none' }, { transform: 'rotate(-9deg)', offset: .18 }, { transform: 'rotate(7deg)', offset: .4 }, { transform: 'rotate(-4deg)', offset: .62 }, { transform: 'rotate(2deg)', offset: .82 }, { transform: 'none' }],
+  // turn once on the wheel
+  [{ transform: 'none' }, { transform: 'translateY(-8%) scaleX(0)', offset: .25 }, { transform: 'translateY(-11%) scaleX(-1)', offset: .5 }, { transform: 'translateY(-8%) scaleX(0)', offset: .75 }, { transform: 'none' }]
+];
+const still = matchMedia('(prefers-reduced-motion:reduce)');
 s.shelf.forEach((p, i) => {
-  const b = el('button', { type: 'button' }, photo(p.photo, p.caption, vase));
+  const img = photo(p.photo, p.describe, vase);
+  const b = el('button', { type: 'button' }, img);
   b.style.setProperty('--h', p.height / 100);
-  b.onclick = () => setCaption(i);
+  b.setAttribute('aria-pressed', false);
+  b.onclick = () => {
+    b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+    img.getAnimations().forEach(a => a.cancel());
+    if (!still.matches) img.animate(moves[i % moves.length], { duration: 750, easing: 'ease-in-out' });
+  };
   $('#shelf').append(b);
 });
-if (s.shelf.length) setCaption(Math.min(1, s.shelf.length - 1));
 
 // Work
 const work = s.work.filter(p => p.show !== false);
