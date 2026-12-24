@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Draft. Remove the next line when the site is ready to be found in search. -->
+<meta name="robots" content="noindex,nofollow">
+<title>Big Mud Fan · Colors and lettering</title>
+<meta name="description" content="makin weird things out of mud. Ceramics by Sascha Goldsmith, Boston.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ideas/mix.css">
+</head>
+<body>
+<a class="skip" href="#gallery">Skip to the gallery</a>
+<header>
+  <a href="#top" class="name">Sascha Goldsmith<br>Boston, MA</a>
+  <nav aria-label="Main"><a href="#gallery">Gallery</a><a href="#about">About</a><span data-links="nav"></span></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <h1>Big Mud Fan</h1>
+    <div class="shelf" id="shelf"></div>
+    <p class="quick" id="quick"></p>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="about">
+    <img id="about-photo" alt="My hands shaping a cylinder on the wheel">
+    <div>
+      <div class="hello"><p class="tagline" id="tagline"></p></div>
+      <p id="about-text"></p>
+      <p class="links" data-links="about"></p>
+    </div>
+  </section>
+</main>
+<footer><span>Big Mud Fan</span><a href="#top">Back to top</a></footer>
+
+<dialog id="viewer" aria-labelledby="v-title">
+  <button id="close">Close</button>
+  <img id="v-photo" alt="">
+  <div class="v-text">
+    <h2 id="v-title"></h2><p id="v-note"></p><p id="v-size"></p><p class="links" id="v-links"></p>
+    <div class="step"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+  </div>
+</dialog>
+<noscript><p>See the work on <a href="https://www.instagram.com/bigmudfan/">Instagram</a>.</p></noscript>
+<script src="content.js"></script>
+<script src="main.js"></script>
+<div id="mix"><div id="mix-colors"></div><div id="mix-type"></div><p id="mix-note"></p></div>
+<script src="ideas/mix.js"></script>
+</body>
+</html>

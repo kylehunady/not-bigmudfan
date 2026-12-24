@@ -1,0 +1,3 @@
+const verbs=[['Hold','pair'],['Press','grip'],['Turn','wheel'],['Reach','palms']];
+main.innerHTML=`<header><b>big mud fan<span>✳</span></b>${links}</header><section><div class="verbs">${verbs.map(([word],i)=>'<button><small>0'+(i+1)+'</small>'+word+'<i>↗</i></button>').join('')}</div><figure></figure></section><footer><span>Sascha Goldsmith · Boston, MA</span><a href="${pathTo('work')}">View the work →</a></footer>`;
+const list=[...document.querySelectorAll('.verbs button')];function select(i){$('figure').innerHTML=photo(verbs[i][1]);list.forEach((b,j)=>b.ariaPressed=i===j)}list.forEach((b,i)=>{b.onclick=b.onpointerenter=b.onfocus=()=>select(i)});select(0)

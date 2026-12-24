@@ -1,0 +1,9 @@
+@font-face{font-family:block;src:url(fonts/barlowcondensed.ttf);font-weight:100 900}
+@font-face{font-family:fat;src:url(fonts/bowlbyonesc.ttf)}
+@font-face{font-family:pen;src:url(fonts/caveat.ttf);font-weight:400 700}
+body{padding-bottom:150px}
+#mix{position:fixed;inset:auto 0 0;z-index:9;background:#fff;color:#111;padding:12px 3vw;font:15px/1.3 dm,Arial,sans-serif;border-top:1px solid #111;display:grid;gap:8px}
+#mix div{display:flex;gap:8px 18px;flex-wrap:wrap}#mix button{padding:5px 0;border-bottom:2px solid transparent;display:flex;align-items:center;gap:7px}#mix button[aria-pressed=true]{border-color:#111;font-weight:700}
+#mix i{width:18px;height:18px;border:1px solid #1118;display:inline-block}#mix-note{font-size:13px}
+@media(max-width:700px){#mix{font-size:13px;padding:8px 14px;gap:4px}#mix div{gap:2px 12px}body{padding-bottom:210px}}
+.bare #mix{display:none}.bare{padding:0}

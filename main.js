@@ -16,9 +16,11 @@ const photo = (file, alt, standIn) => load(el('img', { alt }), file, standIn);
 
 // Links appear only when there is somewhere to go.
 const ask = text => s.commissionsOpen ? [out(text, s.commissionForm)] : [];
-const shop = () => s.shop ? [out('Shop on Etsy', s.shop)] : [];
-$('[data-links=nav]').append(...shop(), ...(s.commissionsOpen ? ask('Commissions') : [out('Instagram', s.instagram)]));
-$('[data-links=about]').append(out('Instagram', s.instagram), ...shop(), ...ask('Commissions'));
+const links = s.links.filter(l => l.url && (s.commissionsOpen || l.url !== s.commissionForm));
+$('#quick').append(...links.map(l => out(l.label, l.url)));
+if (!s.commissionsOpen) $('#quick').after(el('p', { className: 'paused', textContent: s.pausedNote }));
+$('[data-links=nav]').append(...(s.commissionsOpen ? ask('Commissions') : [out('Instagram', s.instagram)]));
+$('[data-links=about]').append(...links.map(l => out(l.label, l.url)));
 
 // Shelf: click a pot and it pops up or settles back down, each with its own move.
 const moves = [
@@ -73,15 +75,6 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') open(at + 1);
   if (e.key === 'ArrowLeft') open(at - 1);
 });
-
-// Commissions
-$('#ask-title').textContent = s.askTitle;
-const news = s.emailList ? [out('Email me when there’s new work', s.emailList)] : [];
-$('#ask-body').append(...(s.commissionsOpen
-  ? [el('p', { textContent: s.ask }),
-     el('p', { className: 'links' }, out('Commissions and inquiries', s.commissionForm), out('DM me', s.instagram), ...news),
-     el('p', { className: 'ps', textContent: s.askPS })]
-  : [el('p', { textContent: s.pausedNote }), el('p', { className: 'links' }, out('DM me', s.instagram), ...news)]));
 
 // About
 $('#tagline').textContent = s.tagline;

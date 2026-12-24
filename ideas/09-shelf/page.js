@@ -1,0 +1,3 @@
+const pieces=[['bud','A pot on fingertips'],['tower','Two vessels held together'],['pot','A palm around the base']];
+main.innerHTML=`<header><span>Sascha Goldsmith<br>Boston, MA</span>${links}</header><h1>Big Mud Fan</h1><div class="shelf">${pieces.map(([k,t],i)=>'<button aria-label="'+t+'" aria-pressed="'+(i===1)+'">'+form(k)+'</button>').join('')}</div><footer><span class="tag">Choose a vessel</span><em aria-live="polite">Two vessels held together</em><a href="${pathTo('work')}">All work →</a></footer>`;
+const set=[...document.querySelectorAll('.shelf button')];set.forEach((b,i)=>b.onclick=()=>{set.forEach(a=>a.ariaPressed=a===b);$('em').textContent=pieces[i][1]});

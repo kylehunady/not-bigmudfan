@@ -1,0 +1,8 @@
+@font-face{font-family:dm;src:url(fonts/dmsans.ttf);font-weight:100 1000}
+@font-face{font-family:block;src:url(fonts/barlowcondensed.ttf);font-weight:100 1000}
+@font-face{font-family:soft;src:url(fonts/fraunces.ttf);font-weight:100 1000}
+@font-face{font-family:mono;src:url(fonts/spacemono.ttf);font-weight:100 1000}
+@font-face{font-family:book;src:url(fonts/instrumentserif.ttf);font-weight:100 1000}
+@font-face{font-family:fat;src:url(fonts/bowlbyonesc.ttf);font-weight:100 1000}
+@font-face{font-family:pen;src:url(fonts/caveat.ttf);font-weight:100 1000}
+*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}body{font:16px dm,Arial,sans-serif;color:#191918}button,input,a{color:inherit;font:inherit}button,a{cursor:pointer}button{padding:0;border:none;background:none}a{text-decoration:none}a:hover,button:hover{text-decoration:underline;text-underline-offset:.2em}button:focus-visible,a:focus-visible{outline:3px solid currentColor;outline-offset:3px}img,svg{display:block;max-width:100%}h1,h2{font-weight:400}main{position:relative;isolation:isolate;overflow:hidden}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between}nav{gap:clamp(16px,3vw,60px)}.tag{font:12px mono;letter-spacing:.05em;text-transform:uppercase}.form{overflow:visible}#review{display:flex;background:#1b1b19;color:#faf9ee;align-items:center;justify-content:center;padding:16px 4vw;gap:4vw;font:12px dm;flex-wrap:wrap}#review a{padding:6px}#review small{color:#ddd;font-size:11px}@media(max-width:650px){.tag{font-size:10px}#review small{flex-basis:100%;text-align:center}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

@@ -1,7 +1,19 @@
 # Big Mud Fan
 
-A one-page site for Sascha Goldsmith's ceramics. Plain HTML, CSS and JavaScript, with nothing to install or build.
-Open `index.html` in a browser to see it.
+A one-page site for Sascha Goldsmith's ceramics: photos, quick links and a gallery.
+
+**[See it live](https://kylehunady.github.io/not-bigmudfan/)** ·
+**[Browse the other designs](https://kylehunady.github.io/not-bigmudfan/ideas/)** ·
+**[Download everything (.zip)](https://github.com/kylehunady/not-bigmudfan/archive/refs/heads/main.zip)**
+
+After downloading, unzip it and open `index.html` in a browser. There is nothing to install.
+
+| In the download | What it is |
+|---|---|
+| `index.html`, `style.css`, `main.js` | The site |
+| `content.js` | All the words, links and the photo list |
+| `photos/` | The photos on the site |
+| `ideas/` | Twenty other designs that work, plus a color and lettering picker. Safe to delete later. |
 
 ## Changing things
 
@@ -14,11 +26,10 @@ press **Commit changes**. The live site catches up in a minute or two.
 | Hide a piece | Set its `show` to `false` |
 | Change the order | Move its block up or down |
 | Pause commissions | Set `commissionsOpen` to `false` |
-| Add an Etsy shop | Paste the address into `shop` |
-| Add an email sign-up | Paste its link into `emailList` |
+| Add a link, such as an Etsy shop | Copy a line in `links` and edit it |
 | Change or remove the portrait | Edit `portrait` (empty means none) |
 | Link one piece to its Etsy page | Paste the address into that piece's `shopLink` |
-| Change the colors | Edit the four colors at the top of `style.css` |
+| Change the colors | Edit the five colors at the top of `style.css` |
 
 Made a mistake? Every earlier version is under **History** on the file's page.
 

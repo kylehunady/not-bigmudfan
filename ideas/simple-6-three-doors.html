@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Big Mud Fan · Three doors</title>
+<link rel="stylesheet" href="simple.css">
+<style>
+body{background:#f4ead9;color:#22140f}
+main{height:100svh;display:grid;grid-template-rows:auto 1fr}h1{font:400 clamp(30px,5.4vw,84px)/1 fat;text-align:center;padding:2.4vh 0}
+.doors{display:grid;grid-template-columns:repeat(3,1fr)}.doors a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-decoration:none;padding-bottom:3.5vh;gap:3vh;font:400 clamp(20px,2.7vw,44px)/1 fat}
+.doors a:nth-child(1){background:#ff9ab5}.doors a:nth-child(2){background:#ffc93d}.doors a:nth-child(3){background:#7fb6f2}
+.doors img{height:58svh;max-width:88%;object-fit:contain;object-position:bottom;transition:transform .35s cubic-bezier(.3,1.7,.5,1)}.doors a:hover img{transform:translateY(-3vh) rotate(-3deg)}.doors a:nth-child(1) img{height:44svh}.doors a:nth-child(3) img{height:50svh}
+@media(max-width:700px){h1{font-size:11vw}.doors{grid-template-columns:none;grid-template-rows:repeat(3,1fr)}.doors a{flex-direction:row;justify-content:space-between;padding:0 6vw;font-size:min(24px,6vw)}.doors a img,.doors a:nth-child(n) img{height:25svh;max-width:34vw}}
+</style>
+</head>
+<body>
+<main><h1>Big Mud Fan</h1><div class="doors"><a href="#gallery"><img src="../photos/cutout-fingertips.png" alt="">Gallery</a><a href="https://www.instagram.com/bigmudfan/" target="_blank" rel="noopener"><img src="../photos/cutout-held-together.png" alt="">Instagram</a><a href="https://forms.gle/RcmBThPvnmqTceUt9" target="_blank" rel="noopener"><img src="../photos/cutout-palm.png" alt="">Commissions</a></div></main><section id="gallery"><h2>Gallery</h2><div class="grid"></div></section>
+<script src="simple.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+const frames=[['wheel','Throwing'],['rim','Shaping'],['bridge','Joining'],['grip','Carving'],['pair','Standing']];let f=2;
+main.innerHTML=`<header><strong>BIG MUD FAN</strong>${links}</header><div class="row tag"><span>● &nbsp; STUDIO STILLS</span><span>Sascha Goldsmith / Boston</span></div><section></section><footer><button id="back" aria-label="Previous still">←</button><h1></h1><button id="advance">Next still →</button></footer>`;
+function wind(step){f=(f+step+5)%5;$('section').innerHTML=[-1,0,1].map(delta=>{let j=(f+delta+5)%5;return '<figure>'+photo(frames[j][0])+'<small>0'+(j+1)+' A</small></figure>'}).join('');$('h1').innerHTML='<sup>0'+(f+1)+'/05 </sup>'+frames[f][1]}wind(0);$('#back').onclick=()=>wind(-1);$('#advance').onclick=()=>wind(1)
